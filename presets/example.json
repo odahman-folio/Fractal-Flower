@@ -1,0 +1,17 @@
+{
+  "schema": "botanical",
+  "stemType": 2,  "stemIter": 7,  "stemDet": 1.5,  "stemPrm": 8,   "stemHue": 0.73,
+  "petalType": 1, "petalIter": 7, "petalDet": 2.2, "petalPrm": 8,  "petalHue": 0.85,
+  "leafType": 3,  "leafIter": 5,  "leafDet": 1.6,  "leafPrm": 3,   "leafHue": 0.0,
+  "coreType": 6,  "coreIter": 6,  "coreDet": 2.4,  "corePrm": 1.2, "coreHue": 0.53,
+  "stemH": 2.5, "stemR": 0.14, "sway": 0.06,
+  "petalCount": 6, "petalLen": 1.35, "petalW": 0.44,
+  "petalCurl": 0.35, "petalPitch": 0.28,
+  "leafCount": 3, "leafSize": 0.85, "leafDroop": 0.18,
+  "coreSz": 0.34, "relief": 1.0,
+  "surface": 3, "tau": 0.35,
+  "shift": 0.0, "spread": 0.8, "sat": 1.0,
+  "sunAz": 0.9, "sunEl": 0.75,
+  "amb": 0.24, "ao": 0.7, "fog": 0.055, "glow": 0.35,
+  "shadow": 1
+}
