@@ -1,10 +1,4 @@
 # fractal flower — CUDA renderer
-
-The interactive HTML version is the *design tool*. This is the *render engine*:
-same fractals, same scene function, same colour, running on the GPU with no
-browser in the way. Explore in the GUI, hit **COPY CONFIG**, paste it into a
-`.json`, render it here at whatever resolution you can afford.
-
 ## Build
 
 Requires the CUDA Toolkit. Blackwell GPUS need **CUDA 12.8 or newer**. 
