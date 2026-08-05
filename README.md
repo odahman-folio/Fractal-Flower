@@ -2,7 +2,6 @@
 
 <img width="1920" height="1080" alt="flower" src="https://github.com/user-attachments/assets/157a84da-8200-41b6-9f92-3a1cb7e212b6" />
 <img width="1920" height="1080" alt="flower2" src="https://github.com/user-attachments/assets/fb2c14a5-4653-4f1c-9882-429a79bb411d" />
-_________________________________________________________________________________________________________________________________________________________
 
 
 https://github.com/user-attachments/assets/cddb14fe-7e49-48a7-91a0-c77be8020b08
@@ -15,7 +14,7 @@ Raw CUDA ray marcher that grows botanical forms out of 3D fractals — no image 
 
 MIT · CUDA 12.8+ · Linux / Windows / WSL2
 
-Architecture
+## Architecture
 
 Everything links against nothing but the CUDA runtime — plus GLFW, only if you build the preview window.
 
@@ -29,7 +28,7 @@ src/main.cu — CLI, turntable sequences.
 
 PNGs are written with uncompressed deflate so there is nothing to link against — valid, lossless, just larger than they need to be. Run optipng on them if that matters.
 
-Performance
+## Performance
 
 Cost scales with width × height × ss² × steps × iterations. A preview-scale frame is interactive; an 8K frame at --ss 3 --steps 320 with Mandelbulb petals at 8 iterations sits at the far end of that curve — minutes, not seconds, tens of billions of evaluations per still.
 
@@ -37,7 +36,7 @@ If the display driver resets mid-render, lower --tile (each launch gets shorter)
 
 --use_fast_math is on by default in the Makefile. It changes nothing visible but is a large speedup; drop it if you want strict IEEE behaviour.
 
-Build
+## Build
 
 Requires the CUDA Toolkit. Blackwell GPUs need CUDA 12.8 or newer.
 
@@ -90,7 +89,7 @@ Drag to orbit, middle- or right-drag to pan (shift+left-drag also pans), scroll 
 
 SAVE PNG renders the full -w/-h/--ss still to --out (the window freezes while it works — progress prints to the terminal). SAVE CONFIG JSON writes flower_config.json, which you can feed back to --config.
 
-Surface modes
+## Surface modes
 
 surface in the config, same integers as the GUI:
 
@@ -102,7 +101,7 @@ value	mode	what you see
 
 tau only matters in LEVEL SET. Low tau = solid and heavy; high = open and filigreed. 0.35 reads as a solid stem with lacy petals.
 
-Configs & reproducibility
+## Configs & reproducibility
 
 presets/ holds the built-in looks. SAVE CONFIG JSON in the preview window captures the current scene; feed it back with --config, or override single keys with --set. Camera framing (--theta, --phi, --zoom, pan) lives on the CLI.
 
